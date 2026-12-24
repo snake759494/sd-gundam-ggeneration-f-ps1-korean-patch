@@ -1,0 +1,11 @@
+orig/
+duck*/
+fonts/
+*.bin
+*.cue
+*.xdelta
+*.ttf
+*.otf
+*.pkl
+*.sav
+__pycache__/

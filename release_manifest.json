@@ -1,0 +1,114 @@
+{
+  "version": "v1.0",
+  "game": "SD Gundam - GGeneration-F (Japan) SLPS-02900~02902, SLPS-02915",
+  "patches": [
+    {
+      "disc": 1,
+      "source_name": "SD Gundam - GGeneration-F (Japan) (Disc 1) (Track 1).bin",
+      "result_name": "SD Gundam - GGeneration-F (Japan) (Disc 1) (Track 1) [KR].bin",
+      "xdelta": "SD_Gundam_GGeneration-F_PS1_KO_v1.0_Disc1.xdelta",
+      "xdelta_hash": {
+        "size": 26602326,
+        "crc32": "b96cdc8c",
+        "md5": "e3967a8643f6accf779f5f345f9c9f50",
+        "sha1": "c5ff86319e74e5fbb1ad11eca6b17bcf96fd755c",
+        "sha256": "6fe2b555278db328f7331c8ad575ae0063aaa5c92f37e330ee8fd2411fdffd4b"
+      },
+      "source": {
+        "size": 677893440,
+        "crc32": "6446f57c",
+        "md5": "e259516a8d1ac5dd8b9d75532bb81f37",
+        "sha1": "f49d5daa6cc58637fce0abfab9e2f603ae705014",
+        "sha256": "8bd2d6a8fb19596e6444f5777c50a1dfc7600762f057134b47f28dea3f3fcf26"
+      },
+      "result": {
+        "size": 677893440,
+        "crc32": "434a6ba7",
+        "md5": "ad1382c52cc9fcc904be6c66ed8a2bac",
+        "sha1": "3815f4336bc740f6a861d9f5ead3005103575920",
+        "sha256": "1076884c34d77b5e9c7ee22f3ebec34a41e02e5cbc14d2263f1bc8781f8337e0"
+      }
+    },
+    {
+      "disc": 2,
+      "source_name": "SD Gundam - GGeneration-F (Japan) (Disc 2) (Track 1).bin",
+      "result_name": "SD Gundam - GGeneration-F (Japan) (Disc 2) (Track 1) [KR].bin",
+      "xdelta": "SD_Gundam_GGeneration-F_PS1_KO_v1.0_Disc2.xdelta",
+      "xdelta_hash": {
+        "size": 23684617,
+        "crc32": "e0c5e13a",
+        "md5": "d61efbe5c6f8262cc8df8783307eaf03",
+        "sha1": "215c01016fca59d00f7dac1c6907407a8d524dfa",
+        "sha256": "e519ce19520ce2bec6cf0a9e820a3f93520a512b6a47544e284f4ec250dda23e"
+      },
+      "source": {
+        "size": 703332672,
+        "crc32": "22e3c9f4",
+        "md5": "93c31dc2b4ab2ade485af4c9d773bfc4",
+        "sha1": "4fdb9363f36ce3fe4de4ac37db9e3782db2645b3",
+        "sha256": "66877e724604797ef8ef554028767fbe19047b6d7c42df07b6cee2b210b79a99"
+      },
+      "result": {
+        "size": 703332672,
+        "crc32": "d933ac8a",
+        "md5": "7c1e75ce9dd803fcb63c8a8fc501e0c4",
+        "sha1": "c6d14607647b851ae1dd30d55c639ca20f504b01",
+        "sha256": "049c8bdc3846641644516a9d6834d9d0ea11b962ad71b09ee50c2128758405f7"
+      }
+    },
+    {
+      "disc": 3,
+      "source_name": "SD Gundam - GGeneration-F (Japan) (Disc 3) (Track 1).bin",
+      "result_name": "SD Gundam - GGeneration-F (Japan) (Disc 3) (Track 1) [KR].bin",
+      "xdelta": "SD_Gundam_GGeneration-F_PS1_KO_v1.0_Disc3.xdelta",
+      "xdelta_hash": {
+        "size": 37392894,
+        "crc32": "0a12fe49",
+        "md5": "cad942dcb61bdc85db5eac27176c85f4",
+        "sha1": "598fc1073b88ce7bff0c9d5cacd7f0d9df325e5d",
+        "sha256": "30471071ad3311cc4db77d66d8e48255701597b3afe2d7de58b7ace50c664c6e"
+      },
+      "source": {
+        "size": 684667200,
+        "crc32": "62c67744",
+        "md5": "68cb1bbbbdea5fb8cb04d2208775d91a",
+        "sha1": "5c7e8284cff78cd920a21fedd26e56e93a67f561",
+        "sha256": "7dcf4486664b034df2f1063cb0fd133c0099bf89ce9679c31c43d42e19cb108f"
+      },
+      "result": {
+        "size": 684667200,
+        "crc32": "4dce8e49",
+        "md5": "990ccf2d8b5762d10276928e4eb63cb4",
+        "sha1": "820ccf43f04b2d72df275c4446a74e4ee07646ae",
+        "sha256": "87ad05732c33d3d8a48c11344b19476d4ea9639b18da3138b3a598847afcbe6d"
+      }
+    },
+    {
+      "disc": 4,
+      "source_name": "SD Gundam - GGeneration-F (Japan) (Disc 4) (Premium Disc) (Track 1).bin",
+      "result_name": "SD Gundam - GGeneration-F (Japan) (Disc 4) (Premium Disc) (Track 1) [KR].bin",
+      "xdelta": "SD_Gundam_GGeneration-F_PS1_KO_v1.0_Disc4.xdelta",
+      "xdelta_hash": {
+        "size": 113631585,
+        "crc32": "b310b9f1",
+        "md5": "8a47c359d368ebd78832d8acbd4ce9c2",
+        "sha1": "66eba98e5cb289a8c65287fc2fb62e05fe4ec8a3",
+        "sha256": "cf86d76ffc14bcd93e345ee33f5d590f531467c1c1dc95f53b737a93bc3abfb3"
+      },
+      "source": {
+        "size": 403723152,
+        "crc32": "ee80921f",
+        "md5": "883fb19e87222e7771e59c0a4c1b712c",
+        "sha1": "79a6ac7cb42d75cf548912bff0c74e7e366e9895",
+        "sha256": "44a9d7efa8504a49e2141c84246793ea77ba6acf5a046fc56f4357cfca6d493d"
+      },
+      "result": {
+        "size": 403723152,
+        "crc32": "4440c545",
+        "md5": "61ad361a849100ece0d693fb4b07cc57",
+        "sha1": "3a7d2f2b4dd1f735ae5dbf920f64bf79f5924a68",
+        "sha256": "c2826ceb1627a8adae59a64baa51e59c37a1325759335a273ce87e2b4521aace"
+      }
+    }
+  ]
+}
